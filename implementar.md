@@ -1,4 +1,4 @@
-3#** control of sugar**
+#** control of sugar**
 ## ** OBJETIVO GENERAL**
 
      Desarrollar una App que controle y avisé después de cada comida que debe usar el medicamento para ayudar a mantener un control sobre ello. No sólo lo informará la hora sino que también en que tiempo se debe aplicar el medicamento claro debido a su diagnóstico de la persona.
