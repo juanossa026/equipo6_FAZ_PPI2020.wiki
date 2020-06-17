@@ -8,5 +8,5 @@ Control of sugar, is a mobile application that allows the user to organize remin
 
 ## Autores
 1. juan camilo Ossa Gutierrez
-1. juan diego Henao Gomez
-1. juan jose Muñoz Tobon
+2. juan diego Henao Gomez
+3. juan jose Muñoz Tobon
