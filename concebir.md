@@ -6,5 +6,5 @@ En la ciudad de Medellín ubicada en el departamento de Antioquia, Colombia  ha 
 ## identificación de interesados 
 ![](https://i.imgur.com/nJUT4ur.png)             
 ## vision del producto
-Con nuestra aplicación, queremos que los usuarios al hacer uso de ella, estén tranquilos sin alguna preocupación. Control Of Sugar ayudara a estas personas con un horario, se le notificará por medio de una alarma, nuestros beneficiarios libremente pueden organizar su rutina diaria de automedicación (aplicación de insulina o ingerir algún medicamento).Queremos mejorar el rendimiento en la medicación de las personas. 
+Con nuestra aplicación, queremos que los usuarios al hacer uso de ella, estén tranquilos sin alguna preocupación. Control Of Sugar ayudara a estas personas con un horario, se le notificará por medio de una alarma, nuestros beneficiarios libremente pueden organizar su rutina diaria de automedicación (Aplicación de insulina o ingerir algún medicamento).Queremos mejorar el rendimiento en la medicación de las personas. 
 
