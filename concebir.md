@@ -13,4 +13,4 @@ Con nuestra aplicación, queremos que los usuarios al hacer uso de ella, estén 
 ## misión del producto
 Desarrollar una aplicación movil llamada Control Of Sugar, dirigida especialmente, para las personas que padecen de diabetes, con el objetivo de disminuir el riesgo en coma diabéticos para estas personas. 
 Con nuestra App movil, queremos que este tipo de usuarios cumplan su rutina médica, las personas que cargan con esta enfermedad olvidan el auto medicarse, esto no solo ocurre con las de avanzada edad. Queremos que nuestros usuarios traten de estar más pendientes del cuidado de su salud. 
-
+![](https://i.imgur.com/q1xK0G2.png)
