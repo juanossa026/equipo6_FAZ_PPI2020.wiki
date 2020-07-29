@@ -1,4 +1,4 @@
-#control of sugar
+## control of sugar
 ## Diagrama de espina de pescado
 ![](https://i.imgur.com/klH8JwS.jpg)
 ## declaración de la situación del problema
