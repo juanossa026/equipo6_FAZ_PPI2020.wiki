@@ -1,5 +1,6 @@
 ## control of sugar
 ## prototipo sucio o de baja fidelidad
+https://marvelapp.com/prototype/4ie2397/screen/70860509
 ![](https://i.imgur.com/4asV6fp.jpg)
 ![](https://i.imgur.com/r49EZaW.jpg)
 ![](https://i.imgur.com/WvKFh0d.jpg)
