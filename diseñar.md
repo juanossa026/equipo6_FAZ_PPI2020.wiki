@@ -24,38 +24,26 @@ Para<Que nuestra aplicación se expanda y sea pedida en otros lugares>
 
 ## criterios de aceptación
 -Verificar que si el nombre de usuario y contraseña sean correctos
-
 -Verificar si hay un historial de registros
-
 -Permitir acceso a registros 
 
-
 -Verificar que si tenga la App instalada
-
 -Comprobar si el usuario está registrado o no
-
 -Permitir acceso a la App
 
-
 -Verificar que el nombre de usuario y contraseña sean correctos
-
 -Comprobar que tenga horarios configurados
-
 -Permitir acceso a horario
 
-
 -Verificar que la cuenta este ingresada
-
 -Comprobar que no haya ningún cambio en la cuenta del usuario
-
 -Permitir el acceso seguro a su cuenta
 
-
 -Verificar que la App este bien desarrollada
-
 -Comprobar que las notificaciones sean eficaces con el usuario
-
 -Permitir el éxito de la aplicación
+
+
 
 ## mapa de historia de usuarios
 ![](https://i.imgur.com/FrCCWha.png)
