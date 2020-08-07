@@ -3,7 +3,7 @@
 https://marvelapp.com/prototype/4ie2397/screen/70860509
 ## historias de usuario
 Como <Operador>
-Quiero <Acceder a la Aplicación, en registros>
+Quiero <Acceder a la Aplicación en registros>
 Para <Ver un listado de nuestros usuarios>
  
 -Como <Usuario>
