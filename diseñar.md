@@ -7,28 +7,19 @@ Quiero <Acceder a la Aplicación, en registros>
 Para <Ver un listado de nuestros usuarios>
  
 Como <Usuario>
-
 Quiero<Ingresar a la aplicación>
-
 Para<Organizar su rutina médica>
  
 Como<Usuario>
-
 Quiero<Quiero tener un acceso al horario >
-
 Para<Beneficio y comodidad propios>
  
 Como<Operador>
-
 Quiero<Brindar guardado automático, seguridad y privacidad>
-
 Para<Evitar algún cambio en los registros de nuestros usuarios >
  
-
 Como<Operador>
-
 Quiero<Busco la satisfacción de mis clientes >
-
 Para<Que nuestra aplicación se expanda y sea pedida en otros lugares>
 
 ## criterios de aceptación
