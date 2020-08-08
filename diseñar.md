@@ -50,3 +50,5 @@ Para <Ver un listado de nuestros usuarios>
 ![](https://i.imgur.com/FrCCWha.png)
 ## flujo de tareas
 ![](https://i.imgur.com/0bJIjxK.jpg)
+## cuadro de objetos
+![](https://i.imgur.com/zJUXhcj.png)
