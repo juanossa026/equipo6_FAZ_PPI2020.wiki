@@ -49,6 +49,6 @@ Para <Ver un listado de nuestros usuarios>
 ## mapa de historia de usuarios
 ![](https://i.imgur.com/FrCCWha.png)
 ## flujo de tareas
-![](https://i.imgur.com/0bJIjxK.jpg)
+![](https://i.imgur.com/QzWRh2J.png)
 ## cuadro de objetos
 ![](https://i.imgur.com/zJUXhcj.png)
