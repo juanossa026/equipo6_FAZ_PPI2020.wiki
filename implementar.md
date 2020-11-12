@@ -1,2 +1,2 @@
 ## Modelo entidad relación
-https://drive.google.com/file/d/1btrxJKzhuXk7j_SZ96QOweS-olqRcJNw/view
+file:///C:/Users/lucas%20y%20jackeline/Desktop/modelo_entidad_relacion.png
